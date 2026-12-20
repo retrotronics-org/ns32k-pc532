@@ -5,8 +5,10 @@ National Semiconductor's Series 32000 (NS32K) processor family.
 
 The original PC532 was designed by George Scolaro and Dave Rand in 1989–1990.
 It was distributed with hardware documentation so that enthusiasts could assemble
-their own systems. This repository preserves the Retrotronics CAD reproduction,
-not a new processor design or the original designers' CAD files.
+their own systems. I imported the Gerber PCB art into EagleCAD board editor and
+then reverse annotated the design with a valid schematic matching the routing.
+This allows other enthusiasts to easily make tweaks and reproduce the board
+art with those changes.
 
 ## PC532 architecture
 
@@ -28,8 +30,8 @@ MINIX and NetBSD.
 
 ## Design files
 
-The schematic and board are in EAGLE 7.7.0 XML format. The drawings carry the
-revision marking **1D+**.
+The schematic and board are in EAGLE 7.7.0 XML format. The original board art
+(carried forward) contain the revision marking **1D+**.
 
 | File | Description |
 | --- | --- |
@@ -50,32 +52,13 @@ revision marking **1D+**.
 9. Bypass capacitors and connectors
 10. DRAM parity
 
-## Working with the files
+## Programmable Chips
 
-Open the schematic and its matching board together in a compatible EAGLE
-installation. Keep their base filenames identical to preserve the
-schematic/board association. Device and package definitions are embedded in
-the design files.
-
-Run EAGLE's electrical and design-rule checks before exporting any fabrication
-data. As supplied, the board XML contains three unrouted (layer 19) segments
-on net A18; investigate these with RATSNEST and the schematic rather than
-assuming the layout is complete. Review the routing, footprints, clearances,
-layer stack and power/ground connections against the historical documentation.
-
-The PAL PDF contains equations, not ready-to-program JEDEC files. Firmware,
-fabrication outputs, a verified assembly BOM and programmed PAL images are
-not included in this snapshot.
-
-## Project status
-
-This is an archival/work-in-progress CAD reproduction. Fabrication and
-functional validation status have not been established from the available files.
-Do not treat these files as a verified manufacturing release.
+The PAL PDF contains the original PAL source code in PALASM.  I currently
+don't have a source for the original board ROMs.
 
 ## Provenance and references
 
-- [Retrotronics legacy SVN project](https://retrotronics.org/svn/ns32k/) — source of the imported CAD files and PAL documentation (repository revision 168).
 - [NetBSD/pc532 FAQ](https://www4.netbsd.org/ports/pc532/faq.html) — historical hardware overview and software information.
 - [NetBSD PC532 hardware documentation](https://netbsd.org/docs/Hardware/Machines/PC532/) — historical reference links.
 - [NS32K CPU history: PC532](https://www.cpu-ns32k.net/PC532.html) — photographs and original hardware documentation.
