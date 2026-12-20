@@ -1,4 +1,4 @@
-# PC532 NS32K Motherboard Reporduction
+# PC532 NS32K Motherboard Reproduction
 
 An EAGLE CAD reproduction of the PC532, a community-built motherboard based on
 National Semiconductor's Series 32000 (NS32K) processor family.
